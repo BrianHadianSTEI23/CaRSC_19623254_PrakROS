@@ -1,0 +1,7 @@
+{
+  "package_name": "ros_lab",
+  "non_idl_tuples": [
+    "/home/brian-hadian/vs-code-data/CaRSC_19623254_PrakROS:msg/BatteryVoltage.msg",
+    "/home/brian-hadian/vs-code-data/CaRSC_19623254_PrakROS:srv/Trigger.srv"
+  ]
+}

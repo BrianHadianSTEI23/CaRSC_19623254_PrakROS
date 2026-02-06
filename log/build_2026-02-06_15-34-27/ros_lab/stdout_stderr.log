@@ -1,0 +1,119 @@
+-- The C compiler identification is GNU 11.4.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Found rclcpp: 16.0.17 (/opt/ros/humble/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+-- Found FastRTPS: /opt/ros/humble/include  
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Looking for pthread.h
+-- Looking for pthread.h - found
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+-- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+-- Using PYTHON_EXECUTABLE: /usr/bin/python3
+-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+-- Found PythonExtra: .so  
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/brian-hadian/vs-code-data/CaRSC_19623254_PrakROS/build/ros_lab
+[  2%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[  2%] Built target ros_lab__cpp
+[  2%] Built target ament_cmake_python_symlink_ros_lab
+[  4%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[  6%] [32mBuilding CXX object CMakeFiles/ros_lab__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/ros_lab/msg/detail/dds_fastrtps/battery_voltage__type_support.cpp.o[0m
+[  9%] [32mBuilding CXX object CMakeFiles/ros_lab__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/ros_lab/srv/detail/dds_fastrtps/trigger__type_support.cpp.o[0m
+[ 11%] [32m[1mLinking CXX shared library libros_lab__rosidl_typesupport_fastrtps_cpp.so[0m
+[ 11%] Built target ros_lab__rosidl_typesupport_fastrtps_cpp
+[ 13%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[ 16%] [32mBuilding CXX object CMakeFiles/ros_lab__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/ros_lab/msg/detail/battery_voltage__type_support.cpp.o[0m
+[ 18%] [32mBuilding CXX object CMakeFiles/ros_lab__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/ros_lab/srv/detail/trigger__type_support.cpp.o[0m
+[ 20%] [32m[1mLinking CXX shared library libros_lab__rosidl_typesupport_introspection_cpp.so[0m
+[ 20%] Built target ros_lab__rosidl_typesupport_introspection_cpp
+running egg_info
+creating ros_lab.egg-info
+writing ros_lab.egg-info/PKG-INFO
+writing dependency_links to ros_lab.egg-info/dependency_links.txt
+writing top-level names to ros_lab.egg-info/top_level.txt
+writing manifest file 'ros_lab.egg-info/SOURCES.txt'
+reading manifest file 'ros_lab.egg-info/SOURCES.txt'
+writing manifest file 'ros_lab.egg-info/SOURCES.txt'
+[ 20%] Built target ament_cmake_python_build_ros_lab_egg
+[ 23%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[ 25%] [32mBuilding CXX object CMakeFiles/ros_lab__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/ros_lab/msg/battery_voltage__type_support.cpp.o[0m
+[ 27%] [32mBuilding CXX object CMakeFiles/ros_lab__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/ros_lab/srv/trigger__type_support.cpp.o[0m
+[ 30%] [32m[1mLinking CXX shared library libros_lab__rosidl_typesupport_cpp.so[0m
+[ 30%] Built target ros_lab__rosidl_typesupport_cpp
+[ 32%] [34m[1mGenerating C code for ROS interfaces[0m
+[ 34%] [32mBuilding C object CMakeFiles/ros_lab__rosidl_generator_c.dir/rosidl_generator_c/ros_lab/msg/detail/battery_voltage__functions.c.o[0m
+[ 37%] [32mBuilding C object CMakeFiles/ros_lab__rosidl_generator_c.dir/rosidl_generator_c/ros_lab/srv/detail/trigger__functions.c.o[0m
+[ 39%] [32m[1mLinking C shared library libros_lab__rosidl_generator_c.so[0m
+[ 39%] Built target ros_lab__rosidl_generator_c
+[ 41%] [32mBuilding CXX object CMakeFiles/battery_publisher.dir/src/battery_publisher.cpp.o[0m
+[ 44%] [32m[1mLinking CXX executable battery_publisher[0m
+[ 44%] Built target battery_publisher
+[ 46%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[ 48%] [32mBuilding C object CMakeFiles/ros_lab__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/ros_lab/msg/detail/battery_voltage__type_support.c.o[0m
+[ 51%] [32mBuilding C object CMakeFiles/ros_lab__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/ros_lab/srv/detail/trigger__type_support.c.o[0m
+[ 53%] [32m[1mLinking C shared library libros_lab__rosidl_typesupport_introspection_c.so[0m
+[ 53%] Built target ros_lab__rosidl_typesupport_introspection_c
+[ 55%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[ 58%] [32mBuilding CXX object CMakeFiles/ros_lab__rosidl_typesupport_c.dir/rosidl_typesupport_c/ros_lab/msg/battery_voltage__type_support.cpp.o[0m
+[ 60%] [32mBuilding CXX object CMakeFiles/ros_lab__rosidl_typesupport_c.dir/rosidl_typesupport_c/ros_lab/srv/trigger__type_support.cpp.o[0m
+[ 62%] [32m[1mLinking CXX shared library libros_lab__rosidl_typesupport_c.so[0m
+[ 62%] Built target ros_lab__rosidl_typesupport_c
+[ 65%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[ 67%] [32mBuilding CXX object CMakeFiles/ros_lab__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/ros_lab/msg/detail/battery_voltage__type_support_c.cpp.o[0m
+[ 69%] [32mBuilding CXX object CMakeFiles/ros_lab__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/ros_lab/srv/detail/trigger__type_support_c.cpp.o[0m
+[ 72%] [32m[1mLinking CXX shared library libros_lab__rosidl_typesupport_fastrtps_c.so[0m
+[ 72%] Built target ros_lab__rosidl_typesupport_fastrtps_c
+[ 74%] [32mBuilding CXX object CMakeFiles/battery_monitor.dir/src/battery_monitor.cpp.o[0m
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/brian-hadian/vs-code-data/CaRSC_19623254_PrakROS/src/battery_monitor.cpp:2[m[K:
+[01m[K/home/brian-hadian/vs-code-data/CaRSC_19623254_PrakROS/src/battery_monitor.cpp:[m[K In member function ‘[01m[Kvoid BatteryMonitor::_handle_service(std::shared_ptr<ros_lab::srv::Trigger_Request_<std::allocator<void> > >, std::shared_ptr<ros_lab::srv::Trigger_Response_<std::allocator<void> > >)[m[K’:
+[01m[K/home/brian-hadian/vs-code-data/CaRSC_19623254_PrakROS/src/battery_monitor.cpp:76:136:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[Kc_str[m[K’ in ‘[01m[K((const std::__shared_ptr_access<ros_lab::srv::Trigger_Request_<std::allocator<void> >, __gnu_cxx::_S_atomic, false, false>*)(& request))->std::__shared_ptr_access<ros_lab::srv::Trigger_Request_<std::allocator<void> >, __gnu_cxx::_S_atomic, false, false>::operator->()->ros_lab::srv::Trigger_Request_<std::allocator<void> >::battery_voltage[m[K’, which is of non-class type ‘[01m[Kros_lab::srv::Trigger_Request_<std::allocator<void> >::_battery_voltage_type[m[K’ {aka ‘[01m[Kfloat[m[K’}
+   76 | P_INFO(this->get_logger(), "service '/battery/get_health' dipanggil dengan request: %s", request->battery_voltage.[01;31m[Kc_str[m[K());
+      |                                                                                                                   [01;31m[K^~~~~[m[K
+
+[01m[K/home/brian-hadian/vs-code-data/CaRSC_19623254_PrakROS/src/battery_monitor.cpp:87:9:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ before ‘[01m[K}[m[K’ token
+   87 |         [01;31m[K}[m[K
+      |         [01;31m[K^[m[K
+gmake[2]: *** [CMakeFiles/battery_monitor.dir/build.make:76: CMakeFiles/battery_monitor.dir/src/battery_monitor.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:595: CMakeFiles/battery_monitor.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

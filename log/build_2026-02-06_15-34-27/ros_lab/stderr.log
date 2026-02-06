@@ -1,0 +1,23 @@
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/brian-hadian/vs-code-data/CaRSC_19623254_PrakROS/src/battery_monitor.cpp:2[m[K:
+[01m[K/home/brian-hadian/vs-code-data/CaRSC_19623254_PrakROS/src/battery_monitor.cpp:[m[K In member function ‘[01m[Kvoid BatteryMonitor::_handle_service(std::shared_ptr<ros_lab::srv::Trigger_Request_<std::allocator<void> > >, std::shared_ptr<ros_lab::srv::Trigger_Response_<std::allocator<void> > >)[m[K’:
+[01m[K/home/brian-hadian/vs-code-data/CaRSC_19623254_PrakROS/src/battery_monitor.cpp:76:136:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[Kc_str[m[K’ in ‘[01m[K((const std::__shared_ptr_access<ros_lab::srv::Trigger_Request_<std::allocator<void> >, __gnu_cxx::_S_atomic, false, false>*)(& request))->std::__shared_ptr_access<ros_lab::srv::Trigger_Request_<std::allocator<void> >, __gnu_cxx::_S_atomic, false, false>::operator->()->ros_lab::srv::Trigger_Request_<std::allocator<void> >::battery_voltage[m[K’, which is of non-class type ‘[01m[Kros_lab::srv::Trigger_Request_<std::allocator<void> >::_battery_voltage_type[m[K’ {aka ‘[01m[Kfloat[m[K’}
+   76 | P_INFO(this->get_logger(), "service '/battery/get_health' dipanggil dengan request: %s", request->battery_voltage.[01;31m[Kc_str[m[K());
+      |                                                                                                                   [01;31m[K^~~~~[m[K
+
+[01m[K/home/brian-hadian/vs-code-data/CaRSC_19623254_PrakROS/src/battery_monitor.cpp:87:9:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ before ‘[01m[K}[m[K’ token
+   87 |         [01;31m[K}[m[K
+      |         [01;31m[K^[m[K
+gmake[2]: *** [CMakeFiles/battery_monitor.dir/build.make:76: CMakeFiles/battery_monitor.dir/src/battery_monitor.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:595: CMakeFiles/battery_monitor.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

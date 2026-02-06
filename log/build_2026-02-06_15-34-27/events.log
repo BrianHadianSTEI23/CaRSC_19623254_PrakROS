@@ -1,0 +1,515 @@
+[0.000000] (-) TimerEvent: {}
+[0.002961] (ros_lab) JobQueued: {'identifier': 'ros_lab', 'dependencies': OrderedDict()}
+[0.003093] (ros_lab) JobStarted: {'identifier': 'ros_lab'}
+[0.027875] (ros_lab) JobProgress: {'identifier': 'ros_lab', 'progress': 'cmake'}
+[0.029152] (ros_lab) Command: {'cmd': ['/usr/bin/cmake', '/home/brian-hadian/vs-code-data/CaRSC_19623254_PrakROS', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/brian-hadian/vs-code-data/CaRSC_19623254_PrakROS/install/ros_lab'], 'cwd': '/home/brian-hadian/vs-code-data/CaRSC_19623254_PrakROS/build/ros_lab', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'brian-hadian'), ('LC_TIME', 'id_ID.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('ROS_APT_SOURCE_VERSION', '1.1.0'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/brian-hadian'), ('OLDPWD', '/home/brian-hadian/vs-code-data'), ('DESKTOP_SESSION', 'ubuntu'), ('NVM_BIN', '/home/brian-hadian/.nvm/versions/node/v20.20.0/bin'), ('NVM_INC', '/home/brian-hadian/.nvm/versions/node/v20.20.0/include/node'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'id_ID.UTF-8'), ('SYSTEMD_EXEC_PID', '1696'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('NVM_DIR', '/home/brian-hadian/.nvm'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'brian-hadian'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'brian-hadian'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/brian-hadian/.nvm/versions/node/v20.20.0/bin:/home/brian-hadian/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/brianhadian-ThinkPad-X240:@/tmp/.ICE-unix/1659,unix/brianhadian-ThinkPad-X240:/tmp/.ICE-unix/1659'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/0607f95c_6d8e_4b25_98dd_05a6b2c15de9'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.NWL9J3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.136'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/brian-hadian/vs-code-data/CaRSC_19623254_PrakROS/build/ros_lab'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('NVM_CD_FLAGS', ''), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.100880] (-) TimerEvent: {}
+[0.203967] (-) TimerEvent: {}
+[0.258531] (ros_lab) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.307873] (-) TimerEvent: {}
+[0.409917] (-) TimerEvent: {}
+[0.482044] (ros_lab) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.506129] (ros_lab) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.511159] (-) TimerEvent: {}
+[0.611836] (-) TimerEvent: {}
+[0.713268] (-) TimerEvent: {}
+[0.775118] (ros_lab) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.814073] (ros_lab) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.814384] (-) TimerEvent: {}
+[0.814615] (ros_lab) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.818059] (ros_lab) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.827805] (ros_lab) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.914552] (-) TimerEvent: {}
+[1.015877] (-) TimerEvent: {}
+[1.092759] (ros_lab) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[1.117167] (-) TimerEvent: {}
+[1.121483] (ros_lab) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[1.122719] (ros_lab) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[1.124004] (ros_lab) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[1.129993] (ros_lab) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[1.217424] (-) TimerEvent: {}
+[1.318375] (-) TimerEvent: {}
+[1.419496] (-) TimerEvent: {}
+[1.520235] (-) TimerEvent: {}
+[1.622061] (-) TimerEvent: {}
+[1.671978] (ros_lab) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[1.722169] (-) TimerEvent: {}
+[1.823017] (-) TimerEvent: {}
+[1.863757] (ros_lab) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[1.923602] (-) TimerEvent: {}
+[1.927644] (ros_lab) StdoutLine: {'line': b'-- Found rclcpp: 16.0.17 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[2.023901] (-) TimerEvent: {}
+[2.049428] (ros_lab) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[2.064357] (ros_lab) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[2.090940] (ros_lab) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[2.124253] (-) TimerEvent: {}
+[2.134402] (ros_lab) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[2.191499] (ros_lab) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[2.224353] (-) TimerEvent: {}
+[2.325402] (-) TimerEvent: {}
+[2.355415] (ros_lab) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[2.362994] (ros_lab) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[2.425693] (-) TimerEvent: {}
+[2.528384] (-) TimerEvent: {}
+[2.614445] (ros_lab) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[2.628517] (-) TimerEvent: {}
+[2.670756] (ros_lab) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[2.728623] (-) TimerEvent: {}
+[2.771431] (ros_lab) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[2.801882] (ros_lab) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[2.829921] (-) TimerEvent: {}
+[2.938141] (-) TimerEvent: {}
+[3.039519] (-) TimerEvent: {}
+[3.072510] (ros_lab) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[3.074556] (ros_lab) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[3.139688] (-) TimerEvent: {}
+[3.243127] (-) TimerEvent: {}
+[3.343635] (ros_lab) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[3.344861] (-) TimerEvent: {}
+[3.350141] (ros_lab) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[3.445117] (-) TimerEvent: {}
+[3.522510] (ros_lab) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[3.545528] (-) TimerEvent: {}
+[3.649590] (-) TimerEvent: {}
+[3.754883] (-) TimerEvent: {}
+[3.855384] (-) TimerEvent: {}
+[3.957098] (-) TimerEvent: {}
+[4.057751] (-) TimerEvent: {}
+[4.160039] (-) TimerEvent: {}
+[4.261950] (-) TimerEvent: {}
+[4.362934] (-) TimerEvent: {}
+[4.408438] (ros_lab) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)\n'}
+[4.463861] (-) TimerEvent: {}
+[4.565979] (-) TimerEvent: {}
+[4.666467] (-) TimerEvent: {}
+[4.766989] (-) TimerEvent: {}
+[4.867423] (-) TimerEvent: {}
+[4.968319] (-) TimerEvent: {}
+[5.068798] (-) TimerEvent: {}
+[5.110395] (ros_lab) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[5.168907] (-) TimerEvent: {}
+[5.269343] (-) TimerEvent: {}
+[5.363821] (ros_lab) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[5.369498] (-) TimerEvent: {}
+[5.408184] (ros_lab) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") \n'}
+[5.411046] (ros_lab) StdoutLine: {'line': b'-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)\n'}
+[5.459468] (ros_lab) StdoutLine: {'line': b'-- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") \n'}
+[5.459781] (ros_lab) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[5.459898] (ros_lab) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10\n'}
+[5.459987] (ros_lab) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so\n'}
+[5.469604] (-) TimerEvent: {}
+[5.500196] (ros_lab) StdoutLine: {'line': b'-- Found PythonExtra: .so  \n'}
+[5.569733] (-) TimerEvent: {}
+[5.600021] (ros_lab) StdoutLine: {'line': b'-- Configuring done\n'}
+[5.669886] (-) TimerEvent: {}
+[5.700167] (ros_lab) StdoutLine: {'line': b'-- Generating done\n'}
+[5.767097] (ros_lab) StdoutLine: {'line': b'-- Build files have been written to: /home/brian-hadian/vs-code-data/CaRSC_19623254_PrakROS/build/ros_lab\n'}
+[5.770334] (-) TimerEvent: {}
+[5.826214] (ros_lab) CommandEnded: {'returncode': 0}
+[5.827807] (ros_lab) JobProgress: {'identifier': 'ros_lab', 'progress': 'build'}
+[5.833665] (ros_lab) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/brian-hadian/vs-code-data/CaRSC_19623254_PrakROS/build/ros_lab', '--', '-j4', '-l4'], 'cwd': '/home/brian-hadian/vs-code-data/CaRSC_19623254_PrakROS/build/ros_lab', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'brian-hadian'), ('LC_TIME', 'id_ID.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('ROS_APT_SOURCE_VERSION', '1.1.0'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/brian-hadian'), ('OLDPWD', '/home/brian-hadian/vs-code-data'), ('DESKTOP_SESSION', 'ubuntu'), ('NVM_BIN', '/home/brian-hadian/.nvm/versions/node/v20.20.0/bin'), ('NVM_INC', '/home/brian-hadian/.nvm/versions/node/v20.20.0/include/node'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'id_ID.UTF-8'), ('SYSTEMD_EXEC_PID', '1696'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('NVM_DIR', '/home/brian-hadian/.nvm'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'brian-hadian'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'brian-hadian'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/brian-hadian/.nvm/versions/node/v20.20.0/bin:/home/brian-hadian/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/brianhadian-ThinkPad-X240:@/tmp/.ICE-unix/1659,unix/brianhadian-ThinkPad-X240:/tmp/.ICE-unix/1659'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/0607f95c_6d8e_4b25_98dd_05a6b2c15de9'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.NWL9J3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.136'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/brian-hadian/vs-code-data/CaRSC_19623254_PrakROS/build/ros_lab'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('NVM_CD_FLAGS', ''), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[5.870556] (-) TimerEvent: {}
+[5.972169] (-) TimerEvent: {}
+[6.071761] (ros_lab) StdoutLine: {'line': b'[  2%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[6.073674] (-) TimerEvent: {}
+[6.178454] (-) TimerEvent: {}
+[6.281683] (-) TimerEvent: {}
+[6.386549] (-) TimerEvent: {}
+[6.488788] (-) TimerEvent: {}
+[6.589401] (-) TimerEvent: {}
+[6.694089] (-) TimerEvent: {}
+[6.795641] (-) TimerEvent: {}
+[6.899567] (-) TimerEvent: {}
+[7.000251] (-) TimerEvent: {}
+[7.100979] (-) TimerEvent: {}
+[7.201548] (-) TimerEvent: {}
+[7.303993] (-) TimerEvent: {}
+[7.405027] (-) TimerEvent: {}
+[7.507533] (-) TimerEvent: {}
+[7.608647] (-) TimerEvent: {}
+[7.649757] (ros_lab) StdoutLine: {'line': b'[  2%] Built target ros_lab__cpp\n'}
+[7.708746] (-) TimerEvent: {}
+[7.805131] (ros_lab) StdoutLine: {'line': b'[  2%] Built target ament_cmake_python_symlink_ros_lab\n'}
+[7.809115] (-) TimerEvent: {}
+[7.861169] (ros_lab) StdoutLine: {'line': b'[  4%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[7.909245] (-) TimerEvent: {}
+[8.009673] (-) TimerEvent: {}
+[8.111856] (-) TimerEvent: {}
+[8.212283] (-) TimerEvent: {}
+[8.312994] (-) TimerEvent: {}
+[8.414045] (-) TimerEvent: {}
+[8.515099] (-) TimerEvent: {}
+[8.570504] (ros_lab) StdoutLine: {'line': b'[  6%] \x1b[32mBuilding CXX object CMakeFiles/ros_lab__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/ros_lab/msg/detail/dds_fastrtps/battery_voltage__type_support.cpp.o\x1b[0m\n'}
+[8.615917] (-) TimerEvent: {}
+[8.716548] (-) TimerEvent: {}
+[8.817419] (-) TimerEvent: {}
+[8.917896] (-) TimerEvent: {}
+[9.018360] (-) TimerEvent: {}
+[9.118812] (-) TimerEvent: {}
+[9.219179] (-) TimerEvent: {}
+[9.319584] (-) TimerEvent: {}
+[9.341302] (ros_lab) StdoutLine: {'line': b'[  9%] \x1b[32mBuilding CXX object CMakeFiles/ros_lab__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/ros_lab/srv/detail/dds_fastrtps/trigger__type_support.cpp.o\x1b[0m\n'}
+[9.419725] (-) TimerEvent: {}
+[9.520172] (-) TimerEvent: {}
+[9.622144] (-) TimerEvent: {}
+[9.723317] (-) TimerEvent: {}
+[9.827268] (-) TimerEvent: {}
+[9.928470] (-) TimerEvent: {}
+[10.030004] (-) TimerEvent: {}
+[10.132879] (-) TimerEvent: {}
+[10.233356] (-) TimerEvent: {}
+[10.333828] (-) TimerEvent: {}
+[10.436861] (-) TimerEvent: {}
+[10.537554] (-) TimerEvent: {}
+[10.639963] (-) TimerEvent: {}
+[10.740874] (-) TimerEvent: {}
+[10.842141] (ros_lab) StdoutLine: {'line': b'[ 11%] \x1b[32m\x1b[1mLinking CXX shared library libros_lab__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[10.842569] (-) TimerEvent: {}
+[10.944921] (-) TimerEvent: {}
+[11.046163] (-) TimerEvent: {}
+[11.147209] (-) TimerEvent: {}
+[11.155226] (ros_lab) StdoutLine: {'line': b'[ 11%] Built target ros_lab__rosidl_typesupport_fastrtps_cpp\n'}
+[11.198974] (ros_lab) StdoutLine: {'line': b'[ 13%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[11.247867] (-) TimerEvent: {}
+[11.349005] (-) TimerEvent: {}
+[11.450912] (-) TimerEvent: {}
+[11.552027] (-) TimerEvent: {}
+[11.652850] (-) TimerEvent: {}
+[11.753164] (-) TimerEvent: {}
+[11.853583] (-) TimerEvent: {}
+[11.956054] (-) TimerEvent: {}
+[12.058178] (-) TimerEvent: {}
+[12.159418] (-) TimerEvent: {}
+[12.262656] (-) TimerEvent: {}
+[12.297653] (ros_lab) StdoutLine: {'line': b'[ 16%] \x1b[32mBuilding CXX object CMakeFiles/ros_lab__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/ros_lab/msg/detail/battery_voltage__type_support.cpp.o\x1b[0m\n'}
+[12.362854] (-) TimerEvent: {}
+[12.463706] (-) TimerEvent: {}
+[12.564953] (-) TimerEvent: {}
+[12.668456] (-) TimerEvent: {}
+[12.769876] (-) TimerEvent: {}
+[12.871741] (-) TimerEvent: {}
+[12.974895] (-) TimerEvent: {}
+[13.075826] (-) TimerEvent: {}
+[13.182062] (-) TimerEvent: {}
+[13.283086] (-) TimerEvent: {}
+[13.383675] (-) TimerEvent: {}
+[13.484278] (-) TimerEvent: {}
+[13.584954] (-) TimerEvent: {}
+[13.687260] (-) TimerEvent: {}
+[13.752964] (ros_lab) StdoutLine: {'line': b'[ 18%] \x1b[32mBuilding CXX object CMakeFiles/ros_lab__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/ros_lab/srv/detail/trigger__type_support.cpp.o\x1b[0m\n'}
+[13.787313] (-) TimerEvent: {}
+[13.887861] (-) TimerEvent: {}
+[13.988287] (-) TimerEvent: {}
+[14.089222] (-) TimerEvent: {}
+[14.189541] (-) TimerEvent: {}
+[14.289855] (-) TimerEvent: {}
+[14.390233] (-) TimerEvent: {}
+[14.490870] (-) TimerEvent: {}
+[14.568257] (ros_lab) StdoutLine: {'line': b'[ 20%] \x1b[32m\x1b[1mLinking CXX shared library libros_lab__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[14.590994] (-) TimerEvent: {}
+[14.691358] (-) TimerEvent: {}
+[14.725424] (ros_lab) StdoutLine: {'line': b'[ 20%] Built target ros_lab__rosidl_typesupport_introspection_cpp\n'}
+[14.791861] (-) TimerEvent: {}
+[14.896880] (-) TimerEvent: {}
+[14.997262] (-) TimerEvent: {}
+[15.097605] (-) TimerEvent: {}
+[15.198114] (-) TimerEvent: {}
+[15.298558] (-) TimerEvent: {}
+[15.369221] (ros_lab) StdoutLine: {'line': b'running egg_info\n'}
+[15.370339] (ros_lab) StdoutLine: {'line': b'creating ros_lab.egg-info\n'}
+[15.370839] (ros_lab) StdoutLine: {'line': b'writing ros_lab.egg-info/PKG-INFO\n'}
+[15.371276] (ros_lab) StdoutLine: {'line': b'writing dependency_links to ros_lab.egg-info/dependency_links.txt\n'}
+[15.371617] (ros_lab) StdoutLine: {'line': b'writing top-level names to ros_lab.egg-info/top_level.txt\n'}
+[15.372089] (ros_lab) StdoutLine: {'line': b"writing manifest file 'ros_lab.egg-info/SOURCES.txt'\n"}
+[15.382034] (ros_lab) StdoutLine: {'line': b"reading manifest file 'ros_lab.egg-info/SOURCES.txt'\n"}
+[15.383513] (ros_lab) StdoutLine: {'line': b"writing manifest file 'ros_lab.egg-info/SOURCES.txt'\n"}
+[15.398721] (-) TimerEvent: {}
+[15.447876] (ros_lab) StdoutLine: {'line': b'[ 20%] Built target ament_cmake_python_build_ros_lab_egg\n'}
+[15.467778] (ros_lab) StdoutLine: {'line': b'[ 23%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[15.498862] (-) TimerEvent: {}
+[15.599235] (-) TimerEvent: {}
+[15.699625] (-) TimerEvent: {}
+[15.800204] (-) TimerEvent: {}
+[15.900641] (-) TimerEvent: {}
+[16.000951] (-) TimerEvent: {}
+[16.018411] (ros_lab) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/ros_lab__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/ros_lab/msg/battery_voltage__type_support.cpp.o\x1b[0m\n'}
+[16.101084] (-) TimerEvent: {}
+[16.202523] (-) TimerEvent: {}
+[16.303033] (-) TimerEvent: {}
+[16.403864] (-) TimerEvent: {}
+[16.506610] (-) TimerEvent: {}
+[16.573275] (ros_lab) StdoutLine: {'line': b'[ 27%] \x1b[32mBuilding CXX object CMakeFiles/ros_lab__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/ros_lab/srv/trigger__type_support.cpp.o\x1b[0m\n'}
+[16.606693] (-) TimerEvent: {}
+[16.707321] (-) TimerEvent: {}
+[16.807995] (-) TimerEvent: {}
+[16.908619] (-) TimerEvent: {}
+[17.009500] (-) TimerEvent: {}
+[17.110913] (-) TimerEvent: {}
+[17.132655] (ros_lab) StdoutLine: {'line': b'[ 30%] \x1b[32m\x1b[1mLinking CXX shared library libros_lab__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[17.211055] (-) TimerEvent: {}
+[17.220291] (ros_lab) StdoutLine: {'line': b'[ 30%] Built target ros_lab__rosidl_typesupport_cpp\n'}
+[17.247847] (ros_lab) StdoutLine: {'line': b'[ 32%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[17.311981] (-) TimerEvent: {}
+[17.412562] (-) TimerEvent: {}
+[17.512990] (-) TimerEvent: {}
+[17.613374] (-) TimerEvent: {}
+[17.713784] (-) TimerEvent: {}
+[17.814211] (-) TimerEvent: {}
+[17.914714] (-) TimerEvent: {}
+[18.015470] (-) TimerEvent: {}
+[18.067069] (ros_lab) StdoutLine: {'line': b'[ 34%] \x1b[32mBuilding C object CMakeFiles/ros_lab__rosidl_generator_c.dir/rosidl_generator_c/ros_lab/msg/detail/battery_voltage__functions.c.o\x1b[0m\n'}
+[18.115923] (-) TimerEvent: {}
+[18.158755] (ros_lab) StdoutLine: {'line': b'[ 37%] \x1b[32mBuilding C object CMakeFiles/ros_lab__rosidl_generator_c.dir/rosidl_generator_c/ros_lab/srv/detail/trigger__functions.c.o\x1b[0m\n'}
+[18.216750] (-) TimerEvent: {}
+[18.317436] (-) TimerEvent: {}
+[18.357948] (ros_lab) StdoutLine: {'line': b'[ 39%] \x1b[32m\x1b[1mLinking C shared library libros_lab__rosidl_generator_c.so\x1b[0m\n'}
+[18.417565] (-) TimerEvent: {}
+[18.520155] (-) TimerEvent: {}
+[18.528359] (ros_lab) StdoutLine: {'line': b'[ 39%] Built target ros_lab__rosidl_generator_c\n'}
+[18.590045] (ros_lab) StdoutLine: {'line': b'[ 41%] \x1b[32mBuilding CXX object CMakeFiles/battery_publisher.dir/src/battery_publisher.cpp.o\x1b[0m\n'}
+[18.620300] (-) TimerEvent: {}
+[18.721818] (-) TimerEvent: {}
+[18.822418] (-) TimerEvent: {}
+[18.923868] (-) TimerEvent: {}
+[19.024485] (-) TimerEvent: {}
+[19.126148] (-) TimerEvent: {}
+[19.227393] (-) TimerEvent: {}
+[19.327834] (-) TimerEvent: {}
+[19.428295] (-) TimerEvent: {}
+[19.528707] (-) TimerEvent: {}
+[19.629084] (-) TimerEvent: {}
+[19.729516] (-) TimerEvent: {}
+[19.829860] (-) TimerEvent: {}
+[19.930875] (-) TimerEvent: {}
+[20.031282] (-) TimerEvent: {}
+[20.131682] (-) TimerEvent: {}
+[20.232222] (-) TimerEvent: {}
+[20.333276] (-) TimerEvent: {}
+[20.433811] (-) TimerEvent: {}
+[20.534259] (-) TimerEvent: {}
+[20.634807] (-) TimerEvent: {}
+[20.735211] (-) TimerEvent: {}
+[20.835539] (-) TimerEvent: {}
+[20.936601] (-) TimerEvent: {}
+[21.037072] (-) TimerEvent: {}
+[21.137495] (-) TimerEvent: {}
+[21.237869] (-) TimerEvent: {}
+[21.338293] (-) TimerEvent: {}
+[21.438722] (-) TimerEvent: {}
+[21.539276] (-) TimerEvent: {}
+[21.640345] (-) TimerEvent: {}
+[21.741062] (-) TimerEvent: {}
+[21.841598] (-) TimerEvent: {}
+[21.942145] (-) TimerEvent: {}
+[22.043705] (-) TimerEvent: {}
+[22.144201] (-) TimerEvent: {}
+[22.245345] (-) TimerEvent: {}
+[22.346714] (-) TimerEvent: {}
+[22.447174] (-) TimerEvent: {}
+[22.548123] (-) TimerEvent: {}
+[22.648493] (-) TimerEvent: {}
+[22.749305] (-) TimerEvent: {}
+[22.849734] (-) TimerEvent: {}
+[22.950068] (-) TimerEvent: {}
+[23.050413] (-) TimerEvent: {}
+[23.150732] (-) TimerEvent: {}
+[23.251076] (-) TimerEvent: {}
+[23.351423] (-) TimerEvent: {}
+[23.451747] (-) TimerEvent: {}
+[23.552106] (-) TimerEvent: {}
+[23.652455] (-) TimerEvent: {}
+[23.752852] (-) TimerEvent: {}
+[23.853190] (-) TimerEvent: {}
+[23.954071] (-) TimerEvent: {}
+[24.054511] (-) TimerEvent: {}
+[24.155537] (-) TimerEvent: {}
+[24.255970] (-) TimerEvent: {}
+[24.356297] (-) TimerEvent: {}
+[24.456666] (-) TimerEvent: {}
+[24.557005] (-) TimerEvent: {}
+[24.657339] (-) TimerEvent: {}
+[24.757693] (-) TimerEvent: {}
+[24.858006] (-) TimerEvent: {}
+[24.958337] (-) TimerEvent: {}
+[25.058685] (-) TimerEvent: {}
+[25.159046] (-) TimerEvent: {}
+[25.259385] (-) TimerEvent: {}
+[25.360038] (-) TimerEvent: {}
+[25.460459] (-) TimerEvent: {}
+[25.560793] (-) TimerEvent: {}
+[25.661141] (-) TimerEvent: {}
+[25.761487] (-) TimerEvent: {}
+[25.861818] (-) TimerEvent: {}
+[25.962138] (-) TimerEvent: {}
+[26.063021] (-) TimerEvent: {}
+[26.163655] (-) TimerEvent: {}
+[26.265233] (-) TimerEvent: {}
+[26.365725] (-) TimerEvent: {}
+[26.466076] (-) TimerEvent: {}
+[26.566436] (-) TimerEvent: {}
+[26.666861] (-) TimerEvent: {}
+[26.767185] (-) TimerEvent: {}
+[26.867523] (-) TimerEvent: {}
+[26.967857] (-) TimerEvent: {}
+[27.054256] (ros_lab) StdoutLine: {'line': b'[ 44%] \x1b[32m\x1b[1mLinking CXX executable battery_publisher\x1b[0m\n'}
+[27.067971] (-) TimerEvent: {}
+[27.168745] (-) TimerEvent: {}
+[27.269541] (-) TimerEvent: {}
+[27.370010] (-) TimerEvent: {}
+[27.470485] (-) TimerEvent: {}
+[27.506024] (ros_lab) StdoutLine: {'line': b'[ 44%] Built target battery_publisher\n'}
+[27.526050] (ros_lab) StdoutLine: {'line': b'[ 46%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[27.570591] (-) TimerEvent: {}
+[27.671314] (-) TimerEvent: {}
+[27.771847] (-) TimerEvent: {}
+[27.872172] (-) TimerEvent: {}
+[27.972547] (-) TimerEvent: {}
+[28.073064] (-) TimerEvent: {}
+[28.140935] (ros_lab) StdoutLine: {'line': b'[ 48%] \x1b[32mBuilding C object CMakeFiles/ros_lab__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/ros_lab/msg/detail/battery_voltage__type_support.c.o\x1b[0m\n'}
+[28.173243] (-) TimerEvent: {}
+[28.200891] (ros_lab) StdoutLine: {'line': b'[ 51%] \x1b[32mBuilding C object CMakeFiles/ros_lab__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/ros_lab/srv/detail/trigger__type_support.c.o\x1b[0m\n'}
+[28.274075] (-) TimerEvent: {}
+[28.277605] (ros_lab) StdoutLine: {'line': b'[ 53%] \x1b[32m\x1b[1mLinking C shared library libros_lab__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[28.344420] (ros_lab) StdoutLine: {'line': b'[ 53%] Built target ros_lab__rosidl_typesupport_introspection_c\n'}
+[28.365537] (ros_lab) StdoutLine: {'line': b'[ 55%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[28.374568] (-) TimerEvent: {}
+[28.475937] (-) TimerEvent: {}
+[28.577005] (-) TimerEvent: {}
+[28.678868] (-) TimerEvent: {}
+[28.780447] (-) TimerEvent: {}
+[28.882320] (-) TimerEvent: {}
+[28.983020] (-) TimerEvent: {}
+[29.083942] (-) TimerEvent: {}
+[29.184950] (-) TimerEvent: {}
+[29.286755] (-) TimerEvent: {}
+[29.309656] (ros_lab) StdoutLine: {'line': b'[ 58%] \x1b[32mBuilding CXX object CMakeFiles/ros_lab__rosidl_typesupport_c.dir/rosidl_typesupport_c/ros_lab/msg/battery_voltage__type_support.cpp.o\x1b[0m\n'}
+[29.388761] (-) TimerEvent: {}
+[29.453581] (ros_lab) StdoutLine: {'line': b'[ 60%] \x1b[32mBuilding CXX object CMakeFiles/ros_lab__rosidl_typesupport_c.dir/rosidl_typesupport_c/ros_lab/srv/trigger__type_support.cpp.o\x1b[0m\n'}
+[29.493904] (-) TimerEvent: {}
+[29.594661] (-) TimerEvent: {}
+[29.605906] (ros_lab) StdoutLine: {'line': b'[ 62%] \x1b[32m\x1b[1mLinking CXX shared library libros_lab__rosidl_typesupport_c.so\x1b[0m\n'}
+[29.694903] (-) TimerEvent: {}
+[29.737851] (ros_lab) StdoutLine: {'line': b'[ 62%] Built target ros_lab__rosidl_typesupport_c\n'}
+[29.769724] (ros_lab) StdoutLine: {'line': b'[ 65%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[29.795013] (-) TimerEvent: {}
+[29.897876] (-) TimerEvent: {}
+[30.001579] (-) TimerEvent: {}
+[30.102264] (-) TimerEvent: {}
+[30.202869] (-) TimerEvent: {}
+[30.305075] (-) TimerEvent: {}
+[30.406482] (-) TimerEvent: {}
+[30.507929] (-) TimerEvent: {}
+[30.608607] (-) TimerEvent: {}
+[30.710137] (-) TimerEvent: {}
+[30.815274] (-) TimerEvent: {}
+[30.916707] (-) TimerEvent: {}
+[31.005746] (ros_lab) StdoutLine: {'line': b'[ 67%] \x1b[32mBuilding CXX object CMakeFiles/ros_lab__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/ros_lab/msg/detail/battery_voltage__type_support_c.cpp.o\x1b[0m\n'}
+[31.018155] (-) TimerEvent: {}
+[31.121071] (-) TimerEvent: {}
+[31.224803] (-) TimerEvent: {}
+[31.327257] (-) TimerEvent: {}
+[31.428363] (-) TimerEvent: {}
+[31.530005] (-) TimerEvent: {}
+[31.631135] (-) TimerEvent: {}
+[31.732345] (-) TimerEvent: {}
+[31.834414] (-) TimerEvent: {}
+[31.935133] (-) TimerEvent: {}
+[32.035824] (-) TimerEvent: {}
+[32.037230] (ros_lab) StdoutLine: {'line': b'[ 69%] \x1b[32mBuilding CXX object CMakeFiles/ros_lab__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/ros_lab/srv/detail/trigger__type_support_c.cpp.o\x1b[0m\n'}
+[32.135974] (-) TimerEvent: {}
+[32.236517] (-) TimerEvent: {}
+[32.336875] (-) TimerEvent: {}
+[32.437335] (-) TimerEvent: {}
+[32.537737] (-) TimerEvent: {}
+[32.638096] (-) TimerEvent: {}
+[32.738462] (-) TimerEvent: {}
+[32.802602] (ros_lab) StdoutLine: {'line': b'[ 72%] \x1b[32m\x1b[1mLinking CXX shared library libros_lab__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[32.838584] (-) TimerEvent: {}
+[32.938993] (-) TimerEvent: {}
+[32.993883] (ros_lab) StdoutLine: {'line': b'[ 72%] Built target ros_lab__rosidl_typesupport_fastrtps_c\n'}
+[33.036344] (ros_lab) StdoutLine: {'line': b'[ 74%] \x1b[32mBuilding CXX object CMakeFiles/battery_monitor.dir/src/battery_monitor.cpp.o\x1b[0m\n'}
+[33.039105] (-) TimerEvent: {}
+[33.139888] (-) TimerEvent: {}
+[33.241847] (-) TimerEvent: {}
+[33.344854] (-) TimerEvent: {}
+[33.445346] (-) TimerEvent: {}
+[33.546003] (-) TimerEvent: {}
+[33.646943] (-) TimerEvent: {}
+[33.747524] (-) TimerEvent: {}
+[33.848697] (-) TimerEvent: {}
+[33.949192] (-) TimerEvent: {}
+[34.049624] (-) TimerEvent: {}
+[34.150109] (-) TimerEvent: {}
+[34.250606] (-) TimerEvent: {}
+[34.351171] (-) TimerEvent: {}
+[34.451656] (-) TimerEvent: {}
+[34.552131] (-) TimerEvent: {}
+[34.652613] (-) TimerEvent: {}
+[34.753107] (-) TimerEvent: {}
+[34.853572] (-) TimerEvent: {}
+[34.954072] (-) TimerEvent: {}
+[35.054474] (-) TimerEvent: {}
+[35.154871] (-) TimerEvent: {}
+[35.255272] (-) TimerEvent: {}
+[35.355732] (-) TimerEvent: {}
+[35.456203] (-) TimerEvent: {}
+[35.556643] (-) TimerEvent: {}
+[35.657098] (-) TimerEvent: {}
+[35.757514] (-) TimerEvent: {}
+[35.859653] (-) TimerEvent: {}
+[35.960104] (-) TimerEvent: {}
+[36.060534] (-) TimerEvent: {}
+[36.162089] (-) TimerEvent: {}
+[36.262441] (-) TimerEvent: {}
+[36.362821] (-) TimerEvent: {}
+[36.463153] (-) TimerEvent: {}
+[36.563540] (-) TimerEvent: {}
+[36.663921] (-) TimerEvent: {}
+[36.764290] (-) TimerEvent: {}
+[36.864627] (-) TimerEvent: {}
+[36.965036] (-) TimerEvent: {}
+[37.065417] (-) TimerEvent: {}
+[37.165851] (-) TimerEvent: {}
+[37.266364] (-) TimerEvent: {}
+[37.366724] (-) TimerEvent: {}
+[37.467588] (-) TimerEvent: {}
+[37.568940] (-) TimerEvent: {}
+[37.669255] (-) TimerEvent: {}
+[37.727223] (ros_lab) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24\x1b[m\x1b[K,\n'}
+[37.727551] (ros_lab) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40\x1b[m\x1b[K,\n'}
+[37.727659] (ros_lab) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24\x1b[m\x1b[K,\n'}
+[37.727916] (ros_lab) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20\x1b[m\x1b[K,\n'}
+[37.728074] (ros_lab) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25\x1b[m\x1b[K,\n'}
+[37.728167] (ros_lab) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18\x1b[m\x1b[K,\n'}
+[37.728252] (ros_lab) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20\x1b[m\x1b[K,\n'}
+[37.728349] (ros_lab) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37\x1b[m\x1b[K,\n'}
+[37.728437] (ros_lab) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[37.728610] (ros_lab) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[37.728761] (ros_lab) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[37.728966] (ros_lab) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/brian-hadian/vs-code-data/CaRSC_19623254_PrakROS/src/battery_monitor.cpp:2\x1b[m\x1b[K:\n'}
+[37.729122] (ros_lab) StderrLine: {'line': b'\x1b[01m\x1b[K/home/brian-hadian/vs-code-data/CaRSC_19623254_PrakROS/src/battery_monitor.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid BatteryMonitor::_handle_service(std::shared_ptr<ros_lab::srv::Trigger_Request_<std::allocator<void> > >, std::shared_ptr<ros_lab::srv::Trigger_Response_<std::allocator<void> > >)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[37.729217] (ros_lab) StderrLine: {'line': b'\x1b[01m\x1b[K/home/brian-hadian/vs-code-data/CaRSC_19623254_PrakROS/src/battery_monitor.cpp:76:136:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Krequest for member \xe2\x80\x98\x1b[01m\x1b[Kc_str\x1b[m\x1b[K\xe2\x80\x99 in \xe2\x80\x98\x1b[01m\x1b[K((const std::__shared_ptr_access<ros_lab::srv::Trigger_Request_<std::allocator<void> >, __gnu_cxx::_S_atomic, false, false>*)(& request))->std::__shared_ptr_access<ros_lab::srv::Trigger_Request_<std::allocator<void> >, __gnu_cxx::_S_atomic, false, false>::operator->()->ros_lab::srv::Trigger_Request_<std::allocator<void> >::battery_voltage\x1b[m\x1b[K\xe2\x80\x99, which is of non-class type \xe2\x80\x98\x1b[01m\x1b[Kros_lab::srv::Trigger_Request_<std::allocator<void> >::_battery_voltage_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kfloat\x1b[m\x1b[K\xe2\x80\x99}\n'}
+[37.729322] (ros_lab) StderrLine: {'line': b'   76 | P_INFO(this->get_logger(), "service \'/battery/get_health\' dipanggil dengan request: %s", request->battery_voltage.\x1b[01;31m\x1b[Kc_str\x1b[m\x1b[K());\n'}
+[37.729414] (ros_lab) StderrLine: {'line': b'      |                                                                                                                   \x1b[01;31m\x1b[K^~~~~\x1b[m\x1b[K\n'}
+[37.729492] (ros_lab) StderrLine: {'line': b'\n'}
+[37.729571] (ros_lab) StderrLine: {'line': b'\x1b[01m\x1b[K/home/brian-hadian/vs-code-data/CaRSC_19623254_PrakROS/src/battery_monitor.cpp:87:9:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected \xe2\x80\x98\x1b[01m\x1b[K;\x1b[m\x1b[K\xe2\x80\x99 before \xe2\x80\x98\x1b[01m\x1b[K}\x1b[m\x1b[K\xe2\x80\x99 token\n'}
+[37.729653] (ros_lab) StderrLine: {'line': b'   87 |         \x1b[01;31m\x1b[K}\x1b[m\x1b[K\n'}
+[37.729739] (ros_lab) StderrLine: {'line': b'      |         \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[37.769385] (-) TimerEvent: {}
+[37.869750] (-) TimerEvent: {}
+[37.970137] (-) TimerEvent: {}
+[38.070534] (-) TimerEvent: {}
+[38.171330] (-) TimerEvent: {}
+[38.271820] (-) TimerEvent: {}
+[38.372183] (-) TimerEvent: {}
+[38.472694] (-) TimerEvent: {}
+[38.574431] (-) TimerEvent: {}
+[38.675100] (-) TimerEvent: {}
+[38.775896] (-) TimerEvent: {}
+[38.876377] (-) TimerEvent: {}
+[38.910163] (ros_lab) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/battery_monitor.dir/build.make:76: CMakeFiles/battery_monitor.dir/src/battery_monitor.cpp.o] Error 1\n'}
+[38.910585] (ros_lab) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:595: CMakeFiles/battery_monitor.dir/all] Error 2\n'}
+[38.910808] (ros_lab) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[38.913747] (ros_lab) CommandEnded: {'returncode': 2}
+[38.932202] (ros_lab) JobEnded: {'identifier': 'ros_lab', 'rc': 2}
+[38.943621] (-) EventReactorShutdown: {}

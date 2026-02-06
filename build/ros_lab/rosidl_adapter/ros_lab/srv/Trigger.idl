@@ -1,0 +1,15 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from ros_lab/srv/Trigger.srv
+// generated code does not contain a copyright notice
+
+
+module ros_lab {
+  module srv {
+    struct Trigger_Request {
+      float battery_voltage;
+    };
+    struct Trigger_Response {
+      string message;
+    };
+  };
+};

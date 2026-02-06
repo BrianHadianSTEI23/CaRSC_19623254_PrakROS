@@ -1,0 +1,251 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-93bd63306e74265a6621.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19
+					]
+				},
+				{
+					"build" : "ros_lab__py",
+					"jsonFile" : "directory-ros_lab__py-e6407108b9f36743c053.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "build/ros_lab/ros_lab__py",
+					"targetIndexes" : 
+					[
+						6
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "ros_lab",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_ros_lab_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_ros_lab_egg-82f0c0b58db6939eae3b.json",
+					"name" : "ament_cmake_python_build_ros_lab_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_symlink_ros_lab::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_symlink_ros_lab-d9167f95b40033dd2bad.json",
+					"name" : "ament_cmake_python_symlink_ros_lab",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "battery_monitor::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-battery_monitor-5bab54626ee2f85d7242.json",
+					"name" : "battery_monitor",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "battery_publisher::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-battery_publisher-12544a9a1e5cb34e2814.json",
+					"name" : "battery_publisher",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ros_lab::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ros_lab-54010bdd1eab8c7edee8.json",
+					"name" : "ros_lab",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ros_lab__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ros_lab__cpp-3559ed38d04d24eddfbf.json",
+					"name" : "ros_lab__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "ros_lab__py::@469c62a0c6d9df5b67be",
+					"jsonFile" : "target-ros_lab__py-39beda9f7079eda3591a.json",
+					"name" : "ros_lab__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ros_lab__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ros_lab__rosidl_generator_c-eec0740f8ef3cc3928e7.json",
+					"name" : "ros_lab__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ros_lab__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ros_lab__rosidl_generator_py-bbc91709e49cd2ec965b.json",
+					"name" : "ros_lab__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ros_lab__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ros_lab__rosidl_typesupport_c-9e19834d9448748b6802.json",
+					"name" : "ros_lab__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ros_lab__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ros_lab__rosidl_typesupport_c__pyext-b8980fc5118d2a381d25.json",
+					"name" : "ros_lab__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ros_lab__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ros_lab__rosidl_typesupport_cpp-70dcefc888f0639fe2b6.json",
+					"name" : "ros_lab__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ros_lab__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ros_lab__rosidl_typesupport_fastrtps_c-930b5fe7a10abd70c345.json",
+					"name" : "ros_lab__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ros_lab__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ros_lab__rosidl_typesupport_fastrtps_c__pyext-945f778ba8a5a03cd6aa.json",
+					"name" : "ros_lab__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ros_lab__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ros_lab__rosidl_typesupport_fastrtps_cpp-7527733213e6b592e600.json",
+					"name" : "ros_lab__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ros_lab__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ros_lab__rosidl_typesupport_introspection_c-a23090309e9ca05fc2bb.json",
+					"name" : "ros_lab__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ros_lab__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ros_lab__rosidl_typesupport_introspection_c__pyext-450d49623c7b0aff9bf9.json",
+					"name" : "ros_lab__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ros_lab__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ros_lab__rosidl_typesupport_introspection_cpp-37507341c33720bfab42.json",
+					"name" : "ros_lab__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ros_lab_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ros_lab_uninstall-9f4b901bc6279936570b.json",
+					"name" : "ros_lab_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-7714866ab4bf304fd7bf.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/brian-hadian/vs-code-data/CaRSC_19623254_PrakROS/build/ros_lab",
+		"source" : "/home/brian-hadian/vs-code-data/CaRSC_19623254_PrakROS"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}
